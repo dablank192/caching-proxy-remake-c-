@@ -1,0 +1,9 @@
+@host = http://localhost:5297
+
+###
+
+GET {{host}}/github?username=dablank192
+
+###
+
+GET {{host}}/github?username=octocat
